@@ -1,0 +1,14 @@
+[
+  "Docksal",
+  "DOCKSAL",
+  "Docksal writes .docksal/docksal.env with the default stack.",
+  "Logs (follow)",
+  "Remove (containers and data)",
+  "Restart",
+  "Run the project init (fin init)",
+  "Scaffold .docksal/ here (fin config generate)",
+  "Shell (fin bash)",
+  "Start",
+  "Status",
+  "Stop"
+]
