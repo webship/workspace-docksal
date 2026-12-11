@@ -1,0 +1,14 @@
+{
+  "Docksal": "Docksal",
+  "DOCKSAL": "DOCKSAL",
+  "Docksal writes .docksal/docksal.env with the default stack.": "يكتب Docksal الملف .docksal/docksal.env بالحزمة الافتراضية.",
+  "Logs (follow)": "السجلات (متابعة)",
+  "Remove (containers and data)": "إزالة (الحاويات والبيانات)",
+  "Restart": "إعادة التشغيل",
+  "Run the project init (fin init)": "تشغيل تهيئة المشروع (fin init)",
+  "Scaffold .docksal/ here (fin config generate)": "إنشاء .docksal/ هنا (fin config generate)",
+  "Shell (fin bash)": "صدفة (fin bash)",
+  "Start": "تشغيل",
+  "Status": "الحالة",
+  "Stop": "إيقاف"
+}
