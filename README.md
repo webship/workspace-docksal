@@ -1,5 +1,9 @@
 # @webship.co/workspace-docksal
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-docksal) · [GitHub](https://github.com/webship/workspace-docksal) · [Issues](https://github.com/webship/workspace-docksal/issues) · [Releases](https://github.com/webship/workspace-docksal/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/docksal) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Docksal for the [Webship Workspace](https://github.com/webship/workspace) dashboard: the **DOCKSAL**
 menu on every project folder that carries a .docksal/ folder, with the runtime's verbs as terminal sessions in
 the project, the up/down caption and the site link, and "Scaffold .docksal/ here (fin config generate)" when a new folder is made.
@@ -7,14 +11,16 @@ A runtime of [`@webship.co/workspace-container`](https://github.com/webship/work
 
 A project is a Docksal project when it carries `.docksal/` (`docksal.env` or `docksal.yml`); the site link is `VIRTUAL_HOST` from `docksal.env`, or `<folder>.docksal.site`.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
-bash core/scripts/plugins.sh --require github:webship/workspace-docksal
+bash core/scripts/plugins.sh --require @webship.co/workspace-docksal
 bash core/scripts/plugins.sh --activate docksal --with-needs
 bash core/scripts/plugins.sh --install docksal
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require docksal --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 ## The items it carries
 
